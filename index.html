@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="S11 GYM - Premium Fitness and Bodybuilding. Your ultimate destination for physical transformation.">
+    <title>S11 GYM | Elite Training Facility</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            400: '#FDE047',
+                            500: '#EAB308',
+                            600: '#CA8A04',
+                            700: '#A16207',
+                        },
+                        dark: {
+                            900: '#0a0a0a',
+                            800: '#171717',
+                            700: '#262626',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Oswald', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-black">
+
+    <!-- 1. Navbar -->
+    <nav class="fixed w-full z-50 bg-transparent transition-all duration-300 py-6" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <a href="#" class="flex-shrink-0 flex items-center gap-2 group">
+                    <img src="assets/images/s11 logo.png" alt="S11 Gym Logo" class="h-10 w-auto group-hover:scale-110 transition-transform duration-300">
+                    <span class="font-heading font-bold text-3xl tracking-widest uppercase mt-1">S11<span class="text-gold-500">GYM</span></span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center mt-1">
+                    <a href="#home" class="font-heading text-gray-300 hover:text-gold-500 transition-colors uppercase tracking-widest text-sm relative group">
+                        Home
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold-500 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#about" class="font-heading text-gray-300 hover:text-gold-500 transition-colors uppercase tracking-widest text-sm relative group">
+                        About
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold-500 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#services" class="font-heading text-gray-300 hover:text-gold-500 transition-colors uppercase tracking-widest text-sm relative group">
+                        Services
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold-500 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#plans" class="font-heading text-gray-300 hover:text-gold-500 transition-colors uppercase tracking-widest text-sm relative group">
+                        Plans
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold-500 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#results" class="font-heading text-gray-300 hover:text-gold-500 transition-colors uppercase tracking-widest text-sm relative group">
+                        Results
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold-500 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="https://wa.me/918149733044?text=Hii!%20I%20want%20to%20join%20your%20gym" target="_blank" class="font-heading btn-gold-solid px-6 py-2 rounded uppercase tracking-widest text-sm font-semibold transition-all">
+                        Join Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-gold-500 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden absolute top-full left-0 w-full bg-dark-900 border-b border-dark-800">
+            <div class="px-4 pt-2 pb-6 space-y-1 flex flex-col font-heading uppercase tracking-widest">
+                <a href="#home" class="block px-3 py-3 text-gray-300 hover:text-gold-500 hover:bg-dark-800 rounded">Home</a>
+                <a href="#about" class="block px-3 py-3 text-gray-300 hover:text-gold-500 hover:bg-dark-800 rounded">About</a>
+                <a href="#services" class="block px-3 py-3 text-gray-300 hover:text-gold-500 hover:bg-dark-800 rounded">Services</a>
+                <a href="#plans" class="block px-3 py-3 text-gray-300 hover:text-gold-500 hover:bg-dark-800 rounded">Plans</a>
+                <a href="#results" class="block px-3 py-3 text-gray-300 hover:text-gold-500 hover:bg-dark-800 rounded">Results</a>
+                <a href="https://wa.me/918149733044?text=Hii!%20I%20want%20to%20join%20your%20gym" target="_blank" class="block px-3 py-3 mt-4 text-center text-dark-900 bg-gold-500 font-bold hover:bg-white rounded transition-colors">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="relative h-screen flex items-center overflow-hidden">
+        <!-- Background Image Removed by Request -->
+        <div class="absolute inset-0 z-0 bg-dark-900 opacity-70 scale-105" id="hero-bg"></div>
+        <div class="absolute inset-0 z-0 hero-gradient"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full group">
+            <div class="max-w-3xl">
+                <!-- Subheading with animated dot/line -->
+                <div class="flex items-center gap-3 mb-4 reveal-left">
+                    <div class="w-12 h-1 bg-gold-500"></div>
+                    <span class="text-gold-500 font-heading uppercase font-bold text-sm tracking-[0.2em]">No Excuses, Just Results.</span>
+                </div>
+                
+                <!-- Main Bold Headline with 3D text effect on hover -->
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-heading font-bold leading-[1.1] mb-6 text-white text-glow tilt-wrapper reveal-left" style="transition-delay: 100ms;">
+                    <div class="tilt-element">
+                        TRANSFORM YOUR BODY.<br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-gold-600">BUILD YOUR LEGACY.</span>
+                    </div>
+                </h1>
+                
+                <!-- Motivational Subheadline -->
+                <p class="text-lg md:text-xl text-gray-300 mb-10 font-light max-w-xl reveal-left" style="transition-delay: 200ms;">
+                    Push past your limits in a premium environment crafted for serious athletes. Start taking control of your ultimate transformation today.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-5 reveal-left" style="transition-delay: 300ms;">
+                    <a href="#contact" class="font-heading btn-gold-solid px-8 py-4 rounded text-center text-lg uppercase tracking-widest font-bold">
+                        Start Your Journey
+                    </a>
+                    <a href="#plans" class="font-heading btn-gold px-8 py-4 rounded text-center text-lg uppercase tracking-widest font-bold flex items-center justify-center gap-3">
+                        View Plans
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-10 animate-bounce cursor-pointer reveal" style="transition-delay: 500ms;">
+            <a href="#about" class="text-gray-400 hover:text-gold-500 transition-colors">
+                <i class="fa-solid fa-chevron-down text-3xl text-glow border-2 border-transparent hover:border-gold-500 rounded-full p-2 transition-all"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="py-24 bg-dark-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Image Grid -->
+                <div class="relative reveal-left hidden md:block h-full min-h-[500px]">
+                    <div class="absolute inset-0 rounded overflow-hidden shadow-2xl z-10 border-2 border-dark-800">
+                        <img src="assets/images/s11 gym.webp" alt="S11 Gym Workout" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <!-- Decorative Element -->
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-gold-500 rounded-full blur-[100px] opacity-20 -z-10"></div>
+                </div>
+
+                <!-- Content -->
+                <div class="reveal-right">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-8 h-1 bg-gold-500"></div>
+                        <span class="text-gold-500 font-heading tracking-[0.2em] uppercase text-sm font-semibold">About Us</span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6">
+                        MORE THAN JUST A <span class="text-gold-500">GYM</span>
+                    </h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Founded on the principles of discipline, strength, and community, <img src="assets/images/s11 logo.png" alt="S11 Gym Logo" class="h-5 w-auto inline-block mx-1 align-text-bottom"> S11 GYM provides a premium environment for those taking their fitness journey seriously. We are the architects of transformation.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        With cutting-edge equipment, highly competitive personal trainers, and an atmosphere that demands excellence, we guarantee you'll push beyond your limits.
+                    </p>
+
+                    <ul class="space-y-6 mb-8 mt-4">
+                        <li class="flex items-start gap-4 group">
+                            <div class="w-14 h-14 rounded-full bg-dark-800 border border-dark-700 flex items-center justify-center shrink-0 group-hover:border-gold-500 transition-colors duration-300">
+                                <i class="fa-solid fa-certificate text-gold-500 text-xl group-hover:scale-110 transition-transform duration-300"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold uppercase tracking-wider text-white text-lg group-hover:text-gold-500 transition-colors duration-300">Certified Trainers</h4>
+                                <p class="text-sm text-gray-400 mt-1 leading-relaxed">Work with industry-leading experts strictly dedicated to your success and safety.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 group">
+                            <div class="w-14 h-14 rounded-full bg-dark-800 border border-dark-700 flex items-center justify-center shrink-0 group-hover:border-gold-500 transition-colors duration-300">
+                                <i class="fa-solid fa-dumbbell text-gold-500 text-xl group-hover:scale-110 transition-transform duration-300"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold uppercase tracking-wider text-white text-lg group-hover:text-gold-500 transition-colors duration-300">Modern Equipment</h4>
+                                <p class="text-sm text-gray-400 mt-1 leading-relaxed">State-of-the-art machines, free weights, and functional training areas for every goal.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 group">
+                            <div class="w-14 h-14 rounded-full bg-dark-800 border border-dark-700 flex items-center justify-center shrink-0 group-hover:border-gold-500 transition-colors duration-300">
+                                <i class="fa-solid fa-bullseye text-gold-500 text-xl group-hover:scale-110 transition-transform duration-300"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold uppercase tracking-wider text-white text-lg group-hover:text-gold-500 transition-colors duration-300">Personal Coaching</h4>
+                                <p class="text-sm text-gray-400 mt-1 leading-relaxed">1-on-1 customized routines and actionable milestones tailored specifically to your body.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services Section -->
+    <section id="services" class="py-24 bg-dark-800 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <div class="flex items-center justify-center gap-3 mb-2">
+                    <div class="w-8 h-1 bg-gold-500"></div>
+                    <span class="text-gold-500 font-heading tracking-[0.2em] uppercase text-sm font-semibold">Our Expertise</span>
+                    <div class="w-8 h-1 bg-gold-500"></div>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mt-4">PREMIUM <span class="text-gold-500">SERVICES</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="glass-card p-8 rounded-lg tilt-wrapper group reveal">
+                    <div class="tilt-element flex flex-col h-full">
+                        <div class="w-16 h-16 bg-dark-900 rounded-full flex items-center justify-center mb-6 border border-transparent group-hover:border-gold-500 group-hover:bg-gold-500 transition-all duration-500 shadow-[0_0_0_rgba(234,179,8,0)] group-hover:shadow-[0_0_20px_rgba(234,179,8,0.3)]">
+                            <i class="fa-solid fa-dumbbell text-2xl text-gold-500 group-hover:text-dark-900 transition-colors duration-300"></i>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-4 uppercase tracking-wide group-hover:text-gold-500 transition-colors duration-300">Weight Training</h3>
+                        <p class="text-gray-400 flex-grow font-light leading-relaxed">Build muscle mass and increase your strength with our extensive free weights section and modern isolated machines.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="glass-card p-8 rounded-lg tilt-wrapper group reveal" style="transition-delay: 100ms;">
+                    <div class="tilt-element flex flex-col h-full">
+                        <div class="w-16 h-16 bg-dark-900 rounded-full flex items-center justify-center mb-6 border border-transparent group-hover:border-gold-500 group-hover:bg-gold-500 transition-all duration-500 shadow-[0_0_0_rgba(234,179,8,0)] group-hover:shadow-[0_0_20px_rgba(234,179,8,0.3)]">
+                            <i class="fa-solid fa-user-ninja text-2xl text-gold-500 group-hover:text-dark-900 transition-colors duration-300"></i>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-4 uppercase tracking-wide group-hover:text-gold-500 transition-colors duration-300">Personal Training</h3>
+                        <p class="text-gray-400 flex-grow font-light leading-relaxed">Achieve specific goals faster with focused 1-on-1 coaching, routine adjustments, and form correction.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="glass-card p-8 rounded-lg tilt-wrapper group reveal" style="transition-delay: 200ms;">
+                    <div class="tilt-element flex flex-col h-full">
+                        <div class="w-16 h-16 bg-dark-900 rounded-full flex items-center justify-center mb-6 border border-transparent group-hover:border-gold-500 group-hover:bg-gold-500 transition-all duration-500 shadow-[0_0_0_rgba(234,179,8,0)] group-hover:shadow-[0_0_20px_rgba(234,179,8,0.3)]">
+                            <i class="fa-solid fa-heart-pulse text-2xl text-gold-500 group-hover:text-dark-900 transition-colors duration-300"></i>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-4 uppercase tracking-wide group-hover:text-gold-500 transition-colors duration-300">Cardio Programs</h3>
+                        <p class="text-gray-400 flex-grow font-light leading-relaxed">Burn fat rapidly and improve your endurance with our top-tier treadmills, ellipticals, and step machines.</p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="glass-card p-8 rounded-lg tilt-wrapper group reveal" style="transition-delay: 0ms;">
+                    <div class="tilt-element flex flex-col h-full">
+                        <div class="w-16 h-16 bg-dark-900 rounded-full flex items-center justify-center mb-6 border border-transparent group-hover:border-gold-500 group-hover:bg-gold-500 transition-all duration-500 shadow-[0_0_0_rgba(234,179,8,0)] group-hover:shadow-[0_0_20px_rgba(234,179,8,0.3)]">
+                            <i class="fa-solid fa-apple-whole text-2xl text-gold-500 group-hover:text-dark-900 transition-colors duration-300"></i>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-4 uppercase tracking-wide group-hover:text-gold-500 transition-colors duration-300">Diet Plans</h3>
+                        <p class="text-gray-400 flex-grow font-light leading-relaxed">Fuel your performance. Get custom meal plans and dietary advice from certified sports nutritionists.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="glass-card p-8 rounded-lg tilt-wrapper group reveal" style="transition-delay: 100ms;">
+                    <div class="tilt-element flex flex-col h-full">
+                        <div class="w-16 h-16 bg-dark-900 rounded-full flex items-center justify-center mb-6 border border-transparent group-hover:border-gold-500 group-hover:bg-gold-500 transition-all duration-500 shadow-[0_0_0_rgba(234,179,8,0)] group-hover:shadow-[0_0_20px_rgba(234,179,8,0.3)]">
+                            <i class="fa-solid fa-users text-2xl text-gold-500 group-hover:text-dark-900 transition-colors duration-300"></i>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-4 uppercase tracking-wide group-hover:text-gold-500 transition-colors duration-300">Group Classes</h3>
+                        <p class="text-gray-400 flex-grow font-light leading-relaxed">Join high-energy classes including HIIT, Spin, Yoga, and Pilates led by expert instructors to keep you motivated.</p>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="glass-card p-8 rounded-lg tilt-wrapper group reveal" style="transition-delay: 200ms;">
+                    <div class="tilt-element flex flex-col h-full">
+                        <div class="w-16 h-16 bg-dark-900 rounded-full flex items-center justify-center mb-6 border border-transparent group-hover:border-gold-500 group-hover:bg-gold-500 transition-all duration-500 shadow-[0_0_0_rgba(234,179,8,0)] group-hover:shadow-[0_0_20px_rgba(234,179,8,0.3)]">
+                            <i class="fa-solid fa-spa text-2xl text-gold-500 group-hover:text-dark-900 transition-colors duration-300"></i>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold mb-4 uppercase tracking-wide group-hover:text-gold-500 transition-colors duration-300">Recovery Spa</h3>
+                        <p class="text-gray-400 flex-grow font-light leading-relaxed">Recover faster with our premium amenities including saunas, cold plunges, and specialized sports massage therapy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Membership Plans -->
+    <section id="plans" class="py-24 bg-dark-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <div class="flex items-center justify-center gap-3 mb-2">
+                    <div class="w-8 h-1 bg-gold-500"></div>
+                    <span class="text-gold-500 font-heading tracking-[0.2em] uppercase text-sm font-semibold">Pricing</span>
+                    <div class="w-8 h-1 bg-gold-500"></div>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mt-4">MEMBERSHIP <span class="text-gold-500">PLANS</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center max-w-4xl mx-auto">
+                <!-- Plan 1 -->
+                <div class="glass-card rounded-xl p-8 border border-dark-700 text-center relative overflow-hidden reveal-left hover:border-gold-500 hover:shadow-[0_0_20px_rgba(234,179,8,0.2)] flex flex-col h-full">
+                    <h3 class="text-3xl font-heading font-bold mb-2 uppercase tracking-wider text-gray-300">Monthly</h3>
+                    <div class="flex justify-center items-end gap-1 mb-6">
+                        <span class="text-gold-500 font-heading text-5xl font-bold">₹500</span>
+                        <span class="text-gray-500 mb-1">/mo</span>
+                    </div>
+                    <ul class="text-gray-400 space-y-4 mb-8 text-sm text-left flex-grow">
+                        <li><i class="fa-solid fa-check text-gold-500 mr-3"></i> Access to all gym equipment</li>
+                        <li><i class="fa-solid fa-check text-gold-500 mr-3"></i> Free locker access</li>
+                        <li><i class="fa-solid fa-check text-gold-500 mr-3"></i> General guidance</li>
+                    </ul>
+                    <a href="https://wa.me/918149733044?text=Hii!%20I%20want%20to%20join%20your%20gym" target="_blank" class="block w-full font-heading btn-gold px-6 py-4 rounded uppercase tracking-wider text-sm font-semibold mt-auto">Join Now</a>
+                </div>
+
+                <!-- Plan 2 (Popular) -->
+                <div class="glass-card popular-plan bg-dark-800 rounded-xl p-8 border border-gold-500 text-center relative overflow-hidden z-10 reveal-right hover:shadow-[0_0_40px_rgba(234,179,8,0.4)] flex flex-col h-full">
+                    <div class="absolute top-0 right-0 bg-gold-500 text-dark-900 text-xs font-bold px-3 py-1 uppercase tracking-wider rounded-bl-lg">Best Value</div>
+                    <h3 class="text-3xl font-heading font-bold mb-2 uppercase tracking-wider text-white mt-4">Yearly</h3>
+                    <div class="flex justify-center items-end gap-1 mb-6">
+                        <span class="text-gold-500 font-heading text-6xl font-bold text-glow">₹5000</span>
+                        <span class="text-gray-400 mb-2">/yr</span>
+                    </div>
+                    <ul class="text-gray-300 space-y-4 mb-8 text-sm text-left flex-grow">
+                        <li><i class="fa-solid fa-check text-gold-500 mr-3"></i> Everything in Monthly</li>
+                        <li><i class="fa-solid fa-check text-gold-500 mr-3"></i> 2 Months Free (Save ₹1000)</li>
+                        <li><i class="fa-solid fa-check text-gold-500 mr-3"></i> Personal trainer assessment</li>
+                    </ul>
+                    <a href="https://wa.me/918149733044?text=Hii!%20I%20want%20to%20join%20your%20gym" target="_blank" class="block w-full font-heading btn-gold-solid px-6 py-4 rounded uppercase tracking-wider text-sm font-bold shadow-[0_0_20px_rgba(234,179,8,0.3)] mt-auto">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Results Section -->
+    <section id="results" class="py-24 bg-dark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+                <div>
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-8 h-1 bg-gold-500"></div>
+                        <span class="text-gold-500 font-heading tracking-[0.2em] uppercase text-sm font-semibold">Transformations</span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold mt-4">REAL <span class="text-gold-500">RESULTS</span></h2>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Result 1 -->
+                <div class="glass-card rounded-lg overflow-hidden reveal p-4 group">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1769&auto=format&fit=crop" alt="Result" class="w-full h-48 object-cover rounded mb-4 filter grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <h3 class="text-xl font-heading font-bold uppercase text-white mb-1">Rahul D.</h3>
+                    <p class="text-gold-500 text-xs mb-3 font-semibold uppercase tracking-wider">Lost 15kg in 4 months</p>
+                    <p class="text-gray-400 text-sm italic">"The trainers here pushed me past my limits. I've never felt stronger."</p>
+                </div>
+                <!-- Result 2 -->
+                <div class="glass-card rounded-lg overflow-hidden reveal p-4 group" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1740&auto=format&fit=crop" alt="Result" class="w-full h-48 object-cover rounded mb-4 filter grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <h3 class="text-xl font-heading font-bold uppercase text-white mb-1">Vikram M.</h3>
+                    <p class="text-gold-500 text-xs mb-3 font-semibold uppercase tracking-wider">Gained 8kg Muscle</p>
+                    <p class="text-gray-400 text-sm italic">"The equipment is top notch. The environment keeps me disciplined."</p>
+                </div>
+                <!-- Result 3 -->
+                <div class="glass-card rounded-lg overflow-hidden reveal p-4 group" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1740&auto=format&fit=crop" alt="Result" class="w-full h-48 object-cover rounded mb-4 filter grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <h3 class="text-xl font-heading font-bold uppercase text-white mb-1">Amit S.</h3>
+                    <p class="text-gold-500 text-xs mb-3 font-semibold uppercase tracking-wider">Shredded for Summer</p>
+                    <p class="text-gray-400 text-sm italic">"Best investment I ever made. <img src="assets/images/s11 logo.png" alt="S11 Gym Logo" class="h-4 w-auto inline-block mx-1 align-text-bottom"> S11 GYM is my second home."</p>
+                </div>
+                <!-- Result 4 -->
+                <div class="glass-card rounded-lg overflow-hidden reveal p-4 group" style="transition-delay: 300ms;">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1740&auto=format&fit=crop" alt="Result" class="w-full h-48 object-cover rounded mb-4 filter grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <h3 class="text-xl font-heading font-bold uppercase text-white mb-1">Sahil K.</h3>
+                    <p class="text-gold-500 text-xs mb-3 font-semibold uppercase tracking-wider">Powerlifting Journey</p>
+                    <p class="text-gray-400 text-sm italic">"Heavy weights and a great community. Exactly what I needed to build my foundation."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Testimonials -->
+    <section class="py-24 bg-dark-900 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1740&auto=format&fit=crop')] bg-cover bg-center opacity-5"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 reveal">
+                <i class="fa-solid fa-quote-right text-5xl text-gold-500/20 mb-4 block"></i>
+                <h2 class="text-4xl md:text-5xl font-heading font-bold">GOOGLE <span class="text-gold-500">REVIEWS</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto px-4 reveal">
+                <!-- Review 1 -->
+                <div class="glass-card p-6 md:p-8 rounded-xl border-t-4 border-t-gold-500 relative flex flex-col h-full hover:-translate-y-2 transition-transform">
+                    <div class="absolute top-4 right-4 bg-white p-1.5 rounded-full shadow-lg h-8 w-8 flex items-center justify-center leading-none">
+                        <i class="fa-brands fa-google text-blue-500 text-lg"></i>
+                    </div>
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold text-xl shrink-0">J</div>
+                        <div>
+                            <h4 class="font-heading font-bold text-white text-lg leading-tight">juveria shaikh</h4>
+                            <p class="text-xs text-gray-500">3 reviews · 1 photo<br>3 months ago</p>
+                        </div>
+                    </div>
+                    <div class="flex text-gold-500 mb-2 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <!-- The line-clamp cuts off the long review nicely, hover expands it -->
+                    <p class="text-gray-300 text-sm italic mb-4 leading-relaxed flex-grow">"Absolutely love S11 Gym & Fitness! It's well equipped with amazing minimal interior and new machines, plus it has lift service soo leg days feels a bit lighter because of it , clean washrooms and bathroom and very safe changing rooms . It’s a perfect space for women—safe, comfortable, and super motivating. The trainer is supportive, knowledgeable, and really focuses on proper form and results. The environment is positive, clean, and non-judgmental, which makes working out enjoyable. Highly recommended for all ladies, whether you’re a beginner or experienced 💪✨"</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="glass-card p-6 md:p-8 rounded-xl border-t-4 border-t-gold-500 relative flex flex-col h-full hover:-translate-y-2 transition-transform">
+                    <div class="absolute top-4 right-4 bg-white p-1.5 rounded-full shadow-lg h-8 w-8 flex items-center justify-center leading-none">
+                        <i class="fa-brands fa-google text-blue-500 text-lg"></i>
+                    </div>
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl shrink-0">N</div>
+                        <div>
+                            <h4 class="font-heading font-bold text-white text-lg leading-tight">Naveen Shetty</h4>
+                            <p class="text-xs text-gray-500">4 reviews · 3 photos<br>3 months ago</p>
+                        </div>
+                    </div>
+                    <div class="flex text-gold-500 mb-2 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm italic mb-4 leading-relaxed flex-grow">"Great enviornment for workout with well equiped machineries and qualified trainers ."</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="glass-card p-6 md:p-8 rounded-xl border-t-4 border-t-gold-500 relative flex flex-col h-full hover:-translate-y-2 transition-transform">
+                    <div class="absolute top-4 right-4 bg-white p-1.5 rounded-full shadow-lg h-8 w-8 flex items-center justify-center leading-none">
+                        <i class="fa-brands fa-google text-blue-500 text-lg"></i>
+                    </div>
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center text-white font-bold text-xl shrink-0">A</div>
+                        <div>
+                            <h4 class="font-heading font-bold text-white text-lg leading-tight">Amin Arthani</h4>
+                            <p class="text-xs text-gray-500">1 review · 6 photos<br>a month ago</p>
+                        </div>
+                    </div>
+                    <div class="flex text-gold-500 mb-2 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm italic mb-4 leading-relaxed flex-grow">"best gym in kondwah well maintained ambience"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="py-24 bg-dark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Form -->
+                <div class="reveal-left bg-dark-900 p-8 md:p-10 rounded-xl border border-dark-700 w-full relative h-full flex flex-col">
+                    <!-- Accent styling -->
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-gold-600 via-gold-400 to-gold-600 rounded-t-xl"></div>
+                    
+                    <h2 class="text-3xl font-heading font-bold mb-2 uppercase">Ready to <span class="text-gold-500">Start?</span></h2>
+                    <p class="text-gray-400 mb-8 text-sm">Send us a message and our team will get in touch to schedule your visit.</p>
+                    
+                    <form id="contact-form" class="space-y-6 flex-grow flex flex-col">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2 font-medium">First Name</label>
+                                <input id="fname" type="text" class="w-full bg-dark-800 border border-dark-700 rounded px-4 py-3 text-white focus:outline-none focus:border-gold-500 transition-colors" placeholder="John" required>
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2 font-medium">Last Name</label>
+                                <input id="lname" type="text" class="w-full bg-dark-800 border border-dark-700 rounded px-4 py-3 text-white focus:outline-none focus:border-gold-500 transition-colors" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2 font-medium">Phone Number</label>
+                            <input id="phone" type="tel" class="w-full bg-dark-800 border border-dark-700 rounded px-4 py-3 text-white focus:outline-none focus:border-gold-500 transition-colors" placeholder="+91 8149733044" required>
+                        </div>
+                        <div class="flex-grow flex flex-col">
+                            <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2 font-medium">Message</label>
+                            <textarea id="message" class="w-full h-full min-h-[120px] bg-dark-800 border border-dark-700 rounded px-4 py-3 text-white focus:outline-none focus:border-gold-500 transition-colors resize-none mb-2" placeholder="Tell us about your fitness goals..." required></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn" class="w-full font-heading btn-gold-solid py-4 rounded uppercase tracking-wider font-bold mt-2 shadow-[0_0_15px_rgba(234,179,8,0.2)] hover:shadow-[0_0_25px_rgba(234,179,8,0.4)] transition-shadow">
+                            <span id="btn-text">Visit Us Today</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Info & Map -->
+                <div class="reveal-right flex flex-col justify-between h-full">
+                    <div class="mb-10">
+                        <h2 class="text-4xl md:text-5xl font-heading font-bold mb-8">GET IN <span class="text-gold-500">TOUCH</span></h2>
+                        
+                        <div class="space-y-8">
+                            <div class="flex items-start gap-4 group">
+                                <div class="w-12 h-12 rounded bg-dark-900 border border-dark-700 flex items-center justify-center shrink-0 group-hover:border-gold-500 transition-colors">
+                                    <i class="fa-solid fa-location-dot text-gold-500 text-xl group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-heading font-bold uppercase text-white text-lg">Location</h4>
+                                    <p class="text-gray-400 mt-1">3rd & 4th Floor, Old Sai Service,<br>Talab Chowk, L&T Heights,<br>Kondhwa, Pune, Maharashtra 411048</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 group">
+                                <div class="w-12 h-12 rounded bg-dark-900 border border-dark-700 flex items-center justify-center shrink-0 group-hover:border-gold-500 transition-colors">
+                                    <i class="fa-solid fa-phone text-gold-500 text-xl group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-heading font-bold uppercase text-white text-lg">Phone</h4>
+                                    <p class="text-gray-400 mt-1"><a href="tel:+918149733044" class="hover:text-gold-500 transition-colors">+91 81497 33044</a></p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 group">
+                                <div class="w-12 h-12 rounded bg-dark-900 border border-dark-700 flex items-center justify-center shrink-0 group-hover:border-gold-500 transition-colors">
+                                    <i class="fa-solid fa-clock text-gold-500 text-xl group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-heading font-bold uppercase text-white text-lg">Hours</h4>
+                                    <p class="text-gray-400 mt-1">Mon – Sat: 6:00 AM – 11:00 PM<br><span class="text-red-400">Sunday: Closed</span></p>
+                                </div>
+                            </div>
+
+                            <!-- WhatsApp Contact Info Option -->
+                            <div class="flex items-start gap-4 group cursor-pointer relative" onclick="window.open('https://wa.me/918149733044?text=Hii!%20I%20want%20to%20know%20more%20about%20your%20gym', '_blank')">
+                                <div class="w-12 h-12 rounded bg-dark-900 border border-dark-700 flex items-center justify-center shrink-0 group-hover:border-[#25D366] transition-colors">
+                                    <i class="fa-brands fa-whatsapp text-[#25D366] text-xl group-hover:scale-110 transition-transform flex-shrink-0"></i>
+                                </div>
+                                <div class="flex flex-col items-start w-full">
+                                    <h4 class="font-heading font-bold uppercase text-white text-lg leading-tight">WhatsApp</h4>
+                                    <p class="text-gray-400 mt-1 mb-3">+91 81497 33044</p>
+                                    <a href="https://wa.me/918149733044?text=Hii!%20I%20want%20to%20know%20more%20about%20your%20gym" target="_blank" class="inline-block font-heading text-[#25D366] hover:text-white uppercase tracking-widest text-xs font-semibold border-b border-[#25D366] pb-1 transition-colors hover:border-white">Chat on WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Google Maps Embed -->
+                    <div class="w-full h-48 md:h-64 rounded-xl overflow-hidden border border-dark-700 opacity-90 hover:opacity-100 transition-opacity">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.5!2d73.8800!3d18.4700!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2eaf7b26fc0d7%3A0x6e0e0e0e0e0e0e0e!2sKondhwa%2C%20Pune%2C%20Maharashtra%20411048!5e0!3m2!1sen!2sin!4v1715017000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; filter: invert(90%) hue-rotate(180deg) grayscale(50%) contrast(1.2);" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Footer -->
+    <footer class="bg-dark-900 border-t border-dark-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-1">
+                    <a href="#" class="flex flex-shrink-0 items-center gap-2 mb-6">
+                        <img src="assets/images/s11 logo.png" alt="S11 Gym Logo" class="h-8 w-auto">
+                        <span class="font-heading font-bold text-2xl tracking-widest uppercase mt-1">S11<span class="text-gold-500">GYM</span></span>
+                    </a>
+                    <p class="text-gray-500 text-sm mb-6">Premium fitness facility dedicated to helping you achieve your ultimate physical potential through expert guidance and state-of-the-art equipment.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-gold-500 hover:text-dark-900 transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-gold-500 hover:text-dark-900 transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-gold-500 hover:text-dark-900 transition-colors">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded bg-dark-800 flex items-center justify-center text-gray-400 hover:bg-gold-500 hover:text-dark-900 transition-colors">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-heading font-bold uppercase text-white mb-6 tracking-wider">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li><a href="#home" class="hover:text-gold-500 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-gold-500 transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-gold-500 transition-colors">Services</a></li>
+                        <li><a href="#plans" class="hover:text-gold-500 transition-colors">Memberships</a></li>
+                        <li><a href="#trainers" class="hover:text-gold-500 transition-colors">Trainers</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-heading font-bold uppercase text-white mb-6 tracking-wider">Hours</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li class="flex justify-between"><span>Monday</span><span class="text-gray-400">6 AM – 11 PM</span></li>
+                        <li class="flex justify-between"><span>Tuesday</span><span class="text-gray-400">6 AM – 11 PM</span></li>
+                        <li class="flex justify-between"><span>Wednesday</span><span class="text-gray-400">6 AM – 11 PM</span></li>
+                        <li class="flex justify-between"><span>Thursday</span><span class="text-gray-400">6 AM – 11 PM</span></li>
+                        <li class="flex justify-between"><span>Friday</span><span class="text-gray-400">6 AM – 11 PM</span></li>
+                        <li class="flex justify-between"><span>Saturday</span><span class="text-gray-400">6 AM – 11 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday</span><span class="text-red-400 font-semibold">Closed</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-heading font-bold uppercase text-white mb-6 tracking-wider">Contact Us</h4>
+                    <p class="text-sm text-gray-500 mb-2"><i class="fa-solid fa-location-dot text-gold-500 mr-2"></i>3rd & 4th Floor, Old Sai Service,<br><span class="ml-5">Talab Chowk, Kondhwa, Pune 411048</span></p>
+                    <p class="text-sm text-gray-500 mb-4"><i class="fa-solid fa-phone text-gold-500 mr-2"></i><a href="tel:+918149733044" class="hover:text-gold-500 transition-colors">+91 81497 33044</a></p>
+                    <a href="https://wa.me/918149733044?text=Hii!%20I%20want%20to%20know%20more%20about%20your%20gym" target="_blank" class="inline-flex items-center gap-2 bg-[#25D366] text-white px-4 py-2 rounded text-sm font-semibold hover:bg-[#128C7E] transition-colors">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-dark-800 pt-8 text-center text-sm text-gray-600 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 <img src="assets/images/s11 logo.png" alt="S11 Gym Logo" class="h-4 w-auto inline-block mx-1 align-text-bottom"> S11 GYM. All rights reserved.</p>
+                <p>Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918149733044?text=Hii!%20I%20want%20to%20know%20more%20about%20your%20gym" target="_blank" class="fixed bottom-6 right-6 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center text-4xl shadow-lg hover:scale-110 transition-all duration-300 z-50 group">
+        <span class="absolute inline-flex h-[130%] w-[130%] rounded-full bg-[#25D366] opacity-30 animate-pulse bg-blend-screen mix-blend-screen"></span>
+        <i class="relative fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript for Interactions -->
+    <script src="js/script.js"></script>
+</body>
+</html>
